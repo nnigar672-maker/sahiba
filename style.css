@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background-color: #5b9ab3;
+}
+
+h1 {
+  text-align: center;
+}
+h2{
+  text-align: center;
+}
+
+
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+.app-logo {
+    width: 100px;
+    height: auto;
+    margin-bottom: 30px;
+}
+#resumeOutput {
+    background: white;
+    padding: 30px;
+    margin: auto;
+    width: 40%;
+    margin-bottom: 40px;
+
+}

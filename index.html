@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>Resume builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="resume-header">
+    <img src="logo.png" alt="Logo" class="app-logo">
+</div>
+
+
+<u><h1>RESUME BUILDER</h1></u>
+<form id="resume-form">
+<label>FULL NAME:</label>
+<input type="text" id="name"required><br>
+<label>E-MAIL:</label>
+<input type="email" id="email"required><br>
+<label for="dob">DATE OF BIRTH:</label>
+    <input type="date" id="dob" required><br>
+    <br>
+    <div class="form-group">
+      <hr><label for="gender">GENDER:</label></hr><br>
+      <input type="radio" id="male" name="gender" value="Male">
+      <label for="male">MALE</label>
+
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">FEMALE</label>
+
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">OTHER</label>
+    </div>
+    <br>
+    <hr>
+  </hr>
+    <br>
+<label>PHONE:</label>
+<input type="text" id="phone"required><br>
+<label>ADDRESS:</label>
+<textarea id="address" rows="4"></textarea><br>
+<label>HOBBIES:</label>
+<textarea id="hobbies" rows="4"></textarea><br>
+<label>CARRIER OBJECTIVE:</label>
+<textarea id="carrier-objective" rows="4"></textarea><br>
+<label> QUALIFICATION:</label>
+<textarea id="qualification" rows="4"></textarea><br> 
+<label>SKILLS:</label>
+<textarea id="skills" rows="4"></textarea><br>
+<label>WORK EXPERIENCE:</label>
+<textarea id="work-experience" rows="4"></textarea><br>
+<button type="submit">SUBMIT</button>
+</form>
+<hr>
+
+<div id="resume-preview">
+ 
+<div id="resumeOutput">
+
+<u><h2>MY RESUME</h2></u>
+
+  <hr>
+</hr>
+  <hr><u><h3>*Personal Information</h3></u></hr>
+<p><u><strong>NAME:</u></strong><span id="display-name"></span></p>
+<p><u><strong>E-MAIL:</u></strong><span id="display-email"></span></p>
+ <p><u><strong>DATE OF BIRTH:</u></strong> <span id="display-dob"></span></p>
+ <p><u><strong>GENDER:</u></strong><span id="display-gender"></span></p>
+<p><u><strong>PHONE:</u></strong><span id="display-phone"></span></p>
+<p><u><strong>ADDRESS:</u></strong><span id="display-address"></span></p>
+<hr></hr>
+<hr></hr>
+
+<P><u><strong>HOBBIES:</u></strong><span id="display-hobbies"></span></P>
+<P><u><strong>CARRIER OBJECTIVE:</u></strong></P>
+  <p id="display-carrier-objective"></P>
+<hr>
+</hr>
+<hr>
+</hr>
+<u><h4>*Educational Information</h4></u>
+<p><u><strong>QUALIFICATION:</u></strong></p>
+<p id="display-qualification"></p>
+<p><u><strong>SKILLS:</u></strong></p>
+<p id="display-skills"></p>
+<p><u><strong>WORK EXPERIENCE:</u></strong></p>
+<p id="display-work-experience"></p>
+<hr>
+</hr>
+<hr>
+</hr>
+</div>
+</div>
+
+<button id="downloadBtn">DOWNLOAD PDF</button>
+<div class="resume-header">
+    <img src="logo.png" alt="Logo" class="app-logo">
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="javascript.js"></script>
+</body>
+</html>
